@@ -162,7 +162,7 @@ dependencies = [
 
 [[package]]
 name = "joaju-table"
-version = "0.2.0-dev.64+20261123.c0c4986"
+version = "0.2.0-dev.66+20261123.fd6f27e"
 dependencies = [
  "clap",
  "joaju-csv",
