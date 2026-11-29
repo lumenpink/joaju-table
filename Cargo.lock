@@ -148,9 +148,9 @@ checksum = "8f42a60cbdf9a97f5d2305f08a87dc4e09308d1276d28c869c684d7777685682"
 
 [[package]]
 name = "joaju-csv"
-version = "0.2.0-dev.49+20261122.e410d21"
+version = "0.2.0-dev.50+20261122.dd113f1"
 source = "sparse+https://gambi.2lp.in/api/packages/lumen/cargo/"
-checksum = "ba13277b5bc6549a79229eccc146fb34f41afb5f19c48318d0066e69347ad4db"
+checksum = "8505c07bab081664ae899de703147a1db0a4f6a9fb133385de18145c4553e85c"
 dependencies = [
  "clap",
  "csv",
@@ -162,7 +162,7 @@ dependencies = [
 
 [[package]]
 name = "joaju-table"
-version = "0.2.0-dev.66+20261123.fd6f27e"
+version = "0.2.0-dev.68+20261123.646fd25"
 dependencies = [
  "clap",
  "joaju-csv",
